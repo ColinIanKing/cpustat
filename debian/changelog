@@ -1,3 +1,11 @@
+cpustat (0.03.01-1) unstable; urgency=medium
+
+  * Makefile: bump version to 0.03.01
+  * debian/control: update Standards-Version to 4.7.4.1
+  * Update copyright year
+
+ -- Colin Ian King <colin.i.king@gmail.com>  Fri, 1 Jan 2027 11:34:13 +0000
+
 cpustat (0.03.00-1) unstable; urgency=medium
 
   * Makefile: bump version to 0.03.00
