@@ -56,7 +56,7 @@ dist:
 	rm -rf cpustat-$(VERSION)
 	mkdir cpustat-$(VERSION)
 	cp -rp README.md Makefile cpustat.c cpustat.8 COPYING mascot \
-		.travis.yml snap bash-completion cpustat-$(VERSION)
+		.travis.yml bash-completion cpustat-$(VERSION)
 	tar -Jcf cpustat-$(VERSION).tar.xz cpustat-$(VERSION)
 	rm -rf cpustat-$(VERSION)
 
